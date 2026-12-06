@@ -1,0 +1,7 @@
+# Robots rules for Cyber Cafe Noida
+# Allows search engines to crawl the public website.
+User-agent: *
+Allow: /
+
+# IMPORTANT: Replace YOUR-DOMAIN-HERE with your live domain before publishing.
+Sitemap: https://YOUR-DOMAIN-HERE/sitemap.xml
