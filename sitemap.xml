@@ -1,9 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- SEO: XML sitemap. Replace YOUR-DOMAIN-HERE with the exact live HTTPS domain.
-     Update the lastmod date whenever the homepage is materially updated. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://YOUR-DOMAIN-HERE/</loc>
+    <loc>https://cybercafenoida.com/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
