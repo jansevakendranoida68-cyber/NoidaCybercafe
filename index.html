@@ -60,28 +60,7 @@
 }
 </script>
 <!-- CSS: Existing responsive design and visual styling. Layout is intentionally preserved. -->
-<style>
-:root{--navy:#071b3b;--blue:#1264d8;--cyan:#36c5ef;--ink:#14233d;--muted:#64748b;--paper:#f4f8ff;--line:#e3ebf7;--white:#fff;--shadow:0 18px 45px rgba(9,42,91,.12)}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--paper)}a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit}.wrap{width:min(1160px,calc(100% - 32px));margin:auto}
-header{position:sticky;top:0;z-index:20;background:rgba(7,27,59,.96);backdrop-filter:blur(14px);color:#fff;border-bottom:1px solid #ffffff20}
-.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{display:flex;align-items:center;gap:11px;font-weight:850;letter-spacing:.2px}.logo{width:42px;height:42px;border-radius:14px;background:linear-gradient(135deg,#48d5f5,#1768e8);display:grid;place-items:center;font-weight:950;color:#061b3a;box-shadow:0 8px 24px #1a9be855}.brand small{display:block;color:#b9d5ff;font-size:10px;letter-spacing:1.5px;font-weight:650}.navlinks{display:flex;align-items:center;gap:24px;font-size:14px;color:#dceaff}.navlinks a:hover{color:#54d8ff}.nav-cta,.btn{border:0;border-radius:13px;padding:12px 17px;font-weight:800;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px;transition:.25s}.nav-cta,.primary{background:linear-gradient(135deg,#43d2f3,#2d78f0);color:#061b3a}.btn:hover,.nav-cta:hover{transform:translateY(-3px);box-shadow:0 12px 25px #1c79df40}.menu{display:none;background:transparent;border:1px solid #ffffff55;color:white;border-radius:10px;padding:8px 11px;font-size:20px}
-.hero{position:relative;overflow:hidden;color:#fff;background:radial-gradient(ellipse at 80% 10%,#1768d7 0,transparent 38%),radial-gradient(ellipse at 0 100%,#0d799f 0,transparent 35%),linear-gradient(135deg,#06152f,#0a2e62 65%,#064e82);padding:76px 0 64px}
-.hero:before,.hero:after{content:"";position:absolute;border:1px solid #ffffff18;border-radius:50%;width:420px;height:420px;right:-120px;top:-200px;animation:orbit 18s linear infinite}.hero:after{width:570px;height:570px;right:-190px;top:-270px;animation-duration:28s}
-.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:38px;align-items:center}.eyebrow{display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border:1px solid #ffffff35;border-radius:99px;background:#ffffff10;color:#bfefff;font-size:12px;font-weight:800;letter-spacing:1px}.hero h1{font-size:clamp(36px,5vw,60px);line-height:1.04;margin:18px 0}.hero h1 span{color:#56dcff}.hero p{max-width:600px;color:#d3e5ff;font-size:16px;line-height:1.75}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}.secondary{border:1px solid #ffffff65;color:#fff;background:#ffffff10}.hero-note{font-size:12px;color:#b7d0ee;margin-top:16px}.hero-panel{padding:23px;border:1px solid #ffffff30;background:#ffffff12;border-radius:25px;box-shadow:0 25px 60px #0003;backdrop-filter:blur(12px);animation:float 5s ease-in-out infinite}.panel-top{display:flex;justify-content:space-between;align-items:center;color:#d4e9ff;font-size:12px}.status{background:#0cbd8b;color:#042d2a;padding:6px 10px;border-radius:99px;font-weight:900}.panel-title{font-size:21px;font-weight:850;margin:22px 0 14px}.quick-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.quick{background:#ffffff12;border:1px solid #ffffff1c;border-radius:14px;padding:14px}.quick b{display:block;font-size:14px}.quick small{color:#c2d8f6;font-size:11px}
-section{padding:68px 0}.section-head{text-align:center;max-width:700px;margin:0 auto 32px}.kicker{color:var(--blue);font-size:11px;font-weight:900;letter-spacing:1.8px;text-transform:uppercase}.section-head h2{font-size:clamp(27px,4vw,38px);margin:9px 0;color:var(--navy)}.section-head p{color:var(--muted);line-height:1.65;margin:0}
-.popular{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.service-card{position:relative;overflow:hidden;background:#fff;border:1px solid var(--line);border-radius:21px;padding:22px;box-shadow:var(--shadow);transition:transform .28s,box-shadow .28s;animation:rise .7s both}.service-card:hover{transform:translateY(-8px);box-shadow:0 24px 48px #0c3c7b20}.service-card:after{content:"";position:absolute;width:130px;height:130px;border-radius:50%;background:#d9f2ff;right:-65px;top:-65px;z-index:0}.service-icon{position:relative;z-index:1;width:49px;height:49px;border-radius:15px;display:grid;place-items:center;background:linear-gradient(135deg,#dff7ff,#dce8ff);font-size:24px}.service-card h3{position:relative;z-index:1;margin:17px 0 6px;font-size:19px}.service-card p{position:relative;z-index:1;color:var(--muted);font-size:13px;line-height:1.55;min-height:40px}.service-card button{position:relative;z-index:1;border:0;background:#eaf3ff;color:#1457b4;padding:10px 13px;border-radius:10px;font-weight:850;cursor:pointer}.tc{display:block;margin-top:12px;color:#8492a8;font-size:10px}
-.more{background:#fff}.category-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.category{border:1px solid var(--line);border-radius:17px;overflow:hidden;background:#fff}.category summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;padding:17px 19px;font-weight:850;color:var(--navy)}.category summary::-webkit-details-marker{display:none}.category summary span:first-child{display:flex;gap:11px;align-items:center}.cat-icon{width:37px;height:37px;border-radius:12px;background:#edf5ff;display:grid;place-items:center}.category summary:after{content:"+";font-size:23px;color:var(--blue)}.category[open] summary:after{content:"−"}.service-list{padding:0 19px 17px;display:flex;flex-wrap:wrap;gap:8px}.chip{font-size:12px;color:#315071;background:#f2f7fd;border:1px solid #e3edf9;border-radius:99px;padding:8px 11px}
-.how{background:linear-gradient(135deg,#edf6ff,#f8fbff)}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.step{background:#fff;border:1px solid var(--line);padding:22px;border-radius:18px}.step strong{display:block;color:var(--blue);font-size:12px;letter-spacing:1px}.step h3{margin:9px 0}.step p{color:var(--muted);font-size:13px;line-height:1.6}
-.contact{background:#071b3b;color:#fff}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center}.contact h2{font-size:35px;margin:8px 0 14px}.contact p{color:#c6d9f2;line-height:1.7}.contact-box{background:#ffffff10;border:1px solid #ffffff25;border-radius:20px;padding:23px}.contact-line{padding:11px 0;border-bottom:1px solid #ffffff1c;color:#e5f1ff}.contact-line:last-child{border:0}.contact-line b{display:block;color:#83dfff;font-size:11px;margin-bottom:4px;letter-spacing:1px}.mapframe{width:100%;height:230px;border:0;border-radius:15px;margin-top:14px}
-footer{background:#041229;color:#a9bfda;padding:22px 0;font-size:12px}.footer-inner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
-.float-wa{position:fixed;right:18px;bottom:18px;z-index:30;background:#20c879;color:#032719;border-radius:99px;padding:14px 18px;font-weight:950;box-shadow:0 12px 30px #0c7e4a55;animation:pulse 2.5s infinite}
-.modal{position:fixed;inset:0;z-index:50;background:#06152fc9;display:none;align-items:center;justify-content:center;padding:18px}.modal.show{display:flex}.modal-box{width:min(540px,100%);max-height:90vh;overflow:auto;background:#fff;border-radius:22px;padding:23px;box-shadow:0 30px 80px #0005}.modal-head{display:flex;justify-content:space-between;gap:15px;align-items:center}.modal-head h3{margin:0;color:var(--navy);font-size:22px}.close{border:0;background:#edf3fb;border-radius:10px;padding:8px 12px;cursor:pointer}.doc-note{background:#f1f7ff;border-radius:13px;padding:14px;color:#435875;font-size:13px;line-height:1.6;margin:15px 0}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.field{display:flex;flex-direction:column;gap:6px;margin-bottom:12px}.field label{font-size:12px;font-weight:800;color:#3a4c66}.field input,.field textarea{border:1px solid #dbe5f1;border-radius:11px;padding:12px;outline:none}.field input:focus,.field textarea:focus{border-color:#3985e8;box-shadow:0 0 0 3px #3985e81a}.field.full{grid-column:1/-1}.submit{width:100%;background:linear-gradient(135deg,#23c77a,#12a968);color:#042a1b;padding:14px}.tiny{font-size:10px;color:#7d8da3;line-height:1.5}
-.reveal{opacity:0;transform:translateY(20px);transition:opacity .7s,transform .7s}.reveal.visible{opacity:1;transform:none}
-@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}@keyframes orbit{to{transform:rotate(360deg)}}@keyframes pulse{0%,100%{box-shadow:0 12px 30px #0c7e4a55}50%{box-shadow:0 12px 38px #0c7e4a99}}
-@media(max-width:760px){.hero-panel{display:none}.nav{height:64px}.menu{display:block}.navlinks{display:none;position:absolute;top:64px;left:0;right:0;background:#071b3b;padding:18px 22px 22px;flex-direction:column;align-items:stretch;gap:16px}.navlinks.open{display:flex}.navlinks .nav-cta{text-align:center}.hero{padding:54px 0 48px}.hero-grid{grid-template-columns:1fr;gap:25px}.hero-panel{max-width:520px}.popular{grid-template-columns:repeat(2,1fr);gap:11px}.service-card{padding:16px;border-radius:17px}.service-card h3{font-size:16px}.service-card p{font-size:12px;min-height:55px}.category-grid{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.contact-grid{grid-template-columns:1fr}.contact h2{font-size:29px}section{padding:52px 0}.float-wa{right:12px;bottom:12px;padding:12px 15px}}
-@media(max-width:390px){.popular{grid-template-columns:1fr}.service-card p{min-height:0}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.hero h1{font-size:36px}}
-@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important;transition:none!important}.reveal{opacity:1;transform:none}}
-</style>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 <!-- HEADER: Main navigation and WhatsApp contact link. -->
@@ -89,7 +68,7 @@ footer{background:#041229;color:#a9bfda;padding:22px 0;font-size:12px}.footer-in
  <div class="wrap nav">
   <a class="brand" href="#home"><span class="logo">CC</span><span>CYBER CAFE NOIDA<small>DIGITAL SERVICE CENTER</small></span></a>
   <button class="menu" id="menuBtn" aria-label="Open menu">☰</button>
-  <nav class="navlinks" id="navLinks"><a href="#home">Home</a><a href="#popular">Popular Services</a><a href="#more">More Services</a><a href="#contact">Contact</a><a class="nav-cta" href="https://wa.me/917053658240">WhatsApp Us</a></nav>
+  <nav class="navlinks" id="navLinks"><a href="#home">Home</a><a href="#popular">Popular Services</a><a href="#dailyNotice">Daily Notice</a><a href="#more">More Services</a><a href="#contact">Contact</a><a class="nav-cta" href="https://wa.me/917053658240">WhatsApp Us</a></nav>
  </div>
 </header>
 <!-- MAIN CONTENT: Existing hero, services, process and contact sections. -->
@@ -103,6 +82,41 @@ footer{background:#041229;color:#a9bfda;padding:22px 0;font-size:12px}.footer-in
   <div class="hero-panel"><div class="panel-top"><span>CYBER CAFE NOIDA</span><span class="status">● ENQUIRIES OPEN</span></div><div class="panel-title">How can we help you?</div><div class="quick-grid"><div class="quick">🪪 <b>PAN & PF</b><small>Application assistance</small></div><div class="quick">🖨️ <b>Print & Scan</b><small>Everyday document work</small></div><div class="quick">📸 <b>Photo Studio</b><small>Photo prints & frames</small></div><div class="quick">💳 <b>PVC Cards</b><small>Cards & lamination</small></div></div></div>
  </div>
 </section>
+
+<section class="daily-notice" id="dailyNotice">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="kicker">LATEST UPDATE</div>
+      <h2>Daily Notice & Updates</h2>
+      <p>आज की नई जानकारी और जरूरी सूचनाएँ यहाँ देखें।</p>
+    </div>
+    <div class="notice-entrance">
+      <div class="notice-badge" aria-label="New update">NEW UPDATE</div>
+      <button class="notice-image-wrap" id="openNoticeViewer" type="button" aria-label="Open daily notice in full screen">
+        <!-- रोज़ का पोस्टर बदलने के लिए images/daily-notice.jpg को नई इमेज से replace करें। -->
+        <img
+          class="daily-notice-image"
+          id="dailyNoticeImage"
+          src="images/daily-notice.jpg"
+          alt="Today's notice from Cyber Cafe Noida"
+          loading="lazy"
+        >
+        <span class="notice-image-placeholder">
+          <strong>आज का नोटिस यहाँ दिखाई देगा</strong>
+          <span>नई इमेज को images/daily-notice.jpg नाम से सेव करें।</span>
+        </span>
+        <span class="notice-view-hint" aria-hidden="true">⤢ View full screen</span>
+      </button>
+    </div>
+    <small class="tc notice-caption">Daily notice · Please check for the latest update.</small>
+  </div>
+</section>
+
+<div class="notice-lightbox" id="noticeLightbox" role="dialog" aria-modal="true" aria-label="Daily notice full-screen viewer" aria-hidden="true">
+  <button class="notice-lightbox-close" id="closeNoticeViewer" type="button" aria-label="Close full-screen poster">×</button>
+  <img class="notice-lightbox-image" id="noticeLightboxImage" src="images/daily-notice.jpg" alt="Daily notice enlarged">
+</div>
+
 <section id="popular">
  <div class="wrap"><div class="section-head reveal"><div class="kicker">START HERE</div><h2>Our Popular Services</h2><p>Frequently requested services, placed up front for quick access.</p></div>
  <div class="popular">
@@ -131,42 +145,5 @@ footer{background:#041229;color:#a9bfda;padding:22px 0;font-size:12px}.footer-in
  </div>
 </div>
 <!-- JAVASCRIPT: Service categories, enquiry modal, WhatsApp form and mobile navigation. -->
-<script>
-// SERVICE DATA: Edit these arrays to add, remove or rename the listed services.
-const categories=[
-["🪪","PAN Card Services",["New PAN Card","PAN Card Correction","PAN Reprint","PAN Status Enquiry"]],
-["🏦","PF & Employee Services",["PF Withdrawal Assistance","PF Claim Assistance","PF KYC Guidance","UAN Related Assistance","EPFO Claim Status Guidance"]],
-["🆔","Aadhaar Assistance",["Aadhaar Mobile Number Update Guidance","Aadhaar Address Update Guidance"]],
-["📜","Certificates & Registrations",["Income Certificate Application","Caste Certificate Application","Domicile Certificate Application","Life Certificate Assistance","MSME / Udyam Registration Assistance"]],
-["💸","Banking & Money Services",["Money Transfer","Money Withdrawal","AEPS Banking (where authorised)","Balance Enquiry (where authorised)"]],
-["🖨️","Printing, Scanning & Copies",["Black & White Printout","Colour Printout","Photocopy","Document Scanning","Email / Document Print"]],
-["📷","Photo & Frame Services",["Passport Size Photo","Postcard Size Photo","Glossy Photo Print","Photo Enlargement","Photo Frame Print"]],
-["💳","PVC, ID & Lamination",["PVC Card Printing","ID Card Printing","Lamination Card","Document Lamination","Card Lamination"]],
-["🎓","Student Services",["School Admission Form","College Admission Form","Exam Form","Scholarship Form","Admit Card Download","Result Download","Online Registration Form"]],
-["📝","Online Forms & Applications",["Government Job Application","Recruitment Form","Entrance Exam Form","University Form","Application Form Filling","Online Appointment Assistance"]],
-["💼","Business & Work Services",["Resume / CV Making","Biodata Typing","Hindi Typing","English Typing","MSME Certificate Assistance","Udyam Certificate Download"]],
-["🚆","Travel & Booking Assistance",["Train Ticket Enquiry","Bus Ticket Enquiry","Flight Ticket Enquiry","Travel Form Assistance"]],
-["⚡","Bills & Digital Utilities",["Electricity Bill Payment (where available)","Water Bill Payment (where available)","Mobile Recharge","DTH Recharge","Online Bill Payment Assistance"]],
-["📂","Document & Digital Help",["PDF Merge / Split","PDF Compress","Document Format Conversion","Online Document Upload","Email Account Assistance","Form Print & Download"]]
-];
-// RENDER SERVICES: Builds the category accordions from the data above.
-const grid=document.getElementById("categoryGrid");
-categories.forEach(([icon,title,items])=>{const d=document.createElement("details");d.className="category";const s=document.createElement("summary");s.innerHTML=`<span><span class="cat-icon">${icon}</span>${title}</span>`;const list=document.createElement("div");list.className="service-list";items.forEach(item=>{const b=document.createElement("button");b.type="button";b.className="chip";b.textContent=item;b.addEventListener("click",()=>openService(item));list.appendChild(b)});d.append(s,list);grid.appendChild(d)});
-// ENQUIRY MODAL: Opens the selected service and prepares the enquiry form.
-let selectedService="";const modal=document.getElementById("serviceModal");
-function openService(name){selectedService=name;document.getElementById("modalTitle").textContent=name;const notes={
-"PAN Card Services":"Commonly requested: identity, address and date-of-birth proof as accepted for the chosen PAN application. Exact documents depend on applicant type and current Protean/UTIITSL rules.",
-"PF Services":"Keep your UAN and relevant KYC details ready. Claim type, eligibility and EPFO records determine the documents required. Never share your password or OTP.",
-"Aadhaar Assistance":"Aadhaar updates must be completed through an authorised UIDAI channel/centre. Available update options and supporting documents depend on UIDAI rules. Do not share OTPs here."
-};document.getElementById("docNote").textContent=notes[name]||"Exact documents, fees and eligibility depend on the selected service and current official rules. Contact us first; our team will confirm what is required. Please do not share OTPs, passwords or bank PINs.";modal.classList.add("show");document.getElementById("customerName").focus()}
-document.querySelectorAll("[data-service]").forEach(b=>b.addEventListener("click",()=>openService(b.dataset.service)));
-document.getElementById("closeModal").addEventListener("click",()=>modal.classList.remove("show"));modal.addEventListener("click",e=>{if(e.target===modal)modal.classList.remove("show")});
-// WHATSAPP SUBMISSION: Opens WhatsApp with the visitor-reviewed enquiry message.
-document.getElementById("enquiryForm").addEventListener("submit",e=>{e.preventDefault();const name=document.getElementById("customerName").value.trim(),phone=document.getElementById("customerPhone").value.trim(),email=document.getElementById("customerEmail").value.trim(),address=document.getElementById("customerAddress").value.trim(),note=document.getElementById("customerNote").value.trim();const message=`Hello Cyber Cafe Noida,%0A%0AI want to enquire about: ${encodeURIComponent(selectedService)}%0AName: ${encodeURIComponent(name)}%0AMobile: ${encodeURIComponent(phone)}%0AEmail: ${encodeURIComponent(email||"Not provided")}%0AArea/Address: ${encodeURIComponent(address||"Not provided")}%0ADetails: ${encodeURIComponent(note||"Not provided")}%0A%0APlease contact me.`;
-window.open("https://wa.me/917053658240?text="+message,"_blank","noopener");});
-document.getElementById("menuBtn").addEventListener("click",()=>document.getElementById("navLinks").classList.toggle("open"));document.querySelectorAll("#navLinks a").forEach(a=>a.addEventListener("click",()=>document.getElementById("navLinks").classList.remove("open")));
-document.getElementById("year").textContent=new Date().getFullYear();
-// SCROLL ANIMATION: Reveals cards as they enter the viewport.
-const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add("visible");observer.unobserve(entry.target)}}),{threshold:.12});document.querySelectorAll(".reveal,.service-card").forEach(el=>observer.observe(el));
-</script>
+<script src="script.js" defer></script>
 </body></html>
